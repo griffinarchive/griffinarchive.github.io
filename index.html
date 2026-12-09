@@ -167,6 +167,23 @@
       .hero, .split, .stats, .cards3, .music-grid, .pub-list { grid-template-columns:1fr; }
       nav .wrap { flex-direction:column; align-items:flex-start; }
     }
+#travel details > div {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 450px)) !important;
+  justify-content: start;
+}
+
+#travel figure img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+#travel figcaption {
+  font-size: 14px;
+  margin-top: 8px;
+}
+    
   </style>
 </head>
 <body>
